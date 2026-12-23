@@ -11,6 +11,18 @@ It ships with two clearly separated ways to use it:
 
 The demo room is labelled "Demo" everywhere, never writes to Supabase, and never mixes its sample people with real accounts.
 
+## Live Demo
+
+Experience Petalie here:
+
+**Live Application:** [Petalie](https://petalie-chat-app.vercel.app/)
+
+Petalie is a playful, pastel-inspired chat application
+focused on making online conversations more personal
+and interactive.
+
+The application is live, with ongoing improvements
+to backend connectivity and real-time communication.
 ---
 
 ## What's inside
