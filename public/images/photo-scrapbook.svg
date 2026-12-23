@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="A scrapbook flat lay with a polaroid photo, pressed flowers, washi tape and a tiny ceramic cat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8f0"/>
+      <stop offset="55%" stop-color="#f7ecf7"/>
+      <stop offset="100%" stop-color="#eadff8"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b73b4"/>
+      <stop offset="50%" stop-color="#d5a5c4"/>
+      <stop offset="100%" stop-color="#f9d7b8"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5b3f6e" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#5b3f6e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#b79cd6" opacity=".35"/>
+    </pattern>
+    <clipPath id="polaroidClip"><rect x="148" y="96" width="304" height="308" rx="5"/></clipPath>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#dots)"/>
+
+  <!-- journal page under -->
+  <g transform="translate(52 92) rotate(-8 250 220)">
+    <rect width="496" height="424" rx="18" fill="#fffdf9" stroke="#e7d9ef" stroke-width="3"/>
+    <g stroke="#d8c8e7" stroke-width="2.5" opacity=".8">
+      <path d="M40 70h416M40 116h416M40 162h416M40 208h416M40 254h416M40 300h416M40 346h416M40 392h416"/>
+    </g>
+    <path d="M78 70v322" stroke="#f0b9ca" stroke-width="3" opacity=".8"/>
+  </g>
+
+  <!-- polaroid -->
+  <g transform="translate(156 84) rotate(4 148 190)">
+    <rect x="-8" y="-6" width="320" height="404" rx="10" fill="#443052" opacity=".18" filter="blur(10px)"/>
+    <rect width="304" height="388" rx="10" fill="#fffdf9"/>
+    <rect x="14" y="14" width="276" height="276" rx="4" fill="url(#photo)"/>
+    <g clip-path="url(#polaroidClip)">
+      <!-- sunset scene -->
+      <circle cx="222" cy="196" r="44" fill="#fff0cf" opacity=".95"/>
+      <g fill="#fff4e4" opacity=".75">
+        <ellipse cx="104" cy="176" rx="56" ry="15"/><ellipse cx="132" cy="162" rx="34" ry="16"/>
+        <ellipse cx="236" cy="238" rx="66" ry="14"/><ellipse cx="210" cy="228" rx="34" ry="13"/>
+      </g>
+      <path d="M20 252c40-28 74-44 112-62 26-12 46-2 66 4 12 4 24-22 44-28 20-6 36 14 60 6 22-8 42-24 66-32v112H20Z" fill="#6f5a95" opacity=".75"/>
+      <path d="M20 276c44-24 86-30 128-18 44 12 80-22 124-24 34-2 64 14 104 2v74H20Z" fill="#4e3c70" opacity=".85"/>
+      <g fill="#ffe8ba"><circle cx="112" cy="66" r="2.4"/><circle cx="168" cy="48" r="2"/><circle cx="254" cy="72" r="2.6"/><circle cx="272" cy="118" r="1.8"/><circle cx="88" cy="112" r="1.8"/></g>
+      <path d="M86 74l2.4 5.4 5.4 2.4-5.4 2.4-2.4 5.4-2.4-5.4-5.4-2.4 5.4-2.4z" fill="#fff3d6"/>
+      <path d="M266 192l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#fff3d6"/>
+      <path d="M48 290c42-16 102-18 154-10 54 8 96-8 154-12v30H48Z" fill="#3f305c"/>
+    </g>
+    <text x="152" y="336" text-anchor="middle" font-family="Caveat, Segoe Script, cursive" font-size="38" fill="#6a4c80">the sweetest evening</text>
+    <path d="M76 350c44 4 108 4 152 0" stroke="#e7a9c0" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/>
+  </g>
+
+  <!-- washi tape strips -->
+  <g transform="translate(132 58) rotate(-24)">
+    <rect width="134" height="36" fill="#f4cedb"/>
+    <g fill="#e7a9c0" opacity=".8">
+      <circle cx="14" cy="18" r="4"/><circle cx="44" cy="18" r="4"/><circle cx="74" cy="18" r="4"/><circle cx="104" cy="18" r="4"/><circle cx="130" cy="18" r="4"/>
+    </g>
+  </g>
+  <g transform="translate(384 52) rotate(28)">
+    <rect width="136" height="34" fill="#d9c9f2"/>
+    <g stroke="#a58acf" stroke-width="4" opacity=".65">
+      <path d="M10 8l24 18M34 8L10 26M50 8l24 18M74 8L50 26M90 8l24 18M114 8l-24 18"/>
+    </g>
+  </g>
+  <g transform="translate(454 430) rotate(-18)">
+    <rect width="112" height="32" fill="#c9cbf1"/>
+    <g fill="#fff9f3" opacity=".8"><circle cx="16" cy="16" r="3.5"/><circle cx="40" cy="16" r="3.5"/><circle cx="64" cy="16" r="3.5"/><circle cx="88" cy="16" r="3.5"/></g>
+  </g>
+
+  <!-- pressed flowers -->
+  <g transform="translate(74 356) rotate(-18)">
+    <path d="M40 128C22 88 38 46 80 26" stroke="#88a38b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M44 96c-18 0-28-12-30-26 18-2 30 8 30 26ZM56 64c-10-14-6-28 6-36 10 12 8 28-6 36ZM70 112c10-16 26-18 38-10-8 16-24 20-38 10Z" fill="#a8c3a0"/>
+    <g transform="translate(84 20)">
+      <circle cx="0" cy="-20" r="15" fill="#f2b6ca"/><circle cx="19" cy="-6" r="15" fill="#f6c9d7"/><circle cx="12" cy="18" r="15" fill="#eeb2c8"/><circle cx="-12" cy="18" r="15" fill="#f6c9d7"/><circle cx="-19" cy="-6" r="15" fill="#f2b6ca"/>
+      <circle r="11" fill="#f7d98d"/>
+      <circle r="5" fill="#e9bd66" opacity=".6"/>
+    </g>
+  </g>
+  <g transform="translate(462 300) rotate(16)">
+    <path d="M0 64C22 42 44 22 76 4" stroke="#8fa792" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M26 42c-2-16 8-26 22-28 2 16-8 26-22 28ZM50 22c12-10 26-8 34 2-12 10-26 8-34-2Z" fill="#c8dcc6"/>
+    <g transform="translate(80 2)">
+      <ellipse cx="0" cy="-14" rx="9" ry="14" fill="#f3c3d2"/><ellipse cx="13" cy="-4" rx="9" ry="14" transform="rotate(72 13 -4)" fill="#f7d6e0"/><ellipse cx="8" cy="11" rx="9" ry="14" transform="rotate(144 8 11)" fill="#f3c3d2"/><ellipse cx="-8" cy="11" rx="9" ry="14" transform="rotate(216 -8 11)" fill="#f7d6e0"/><ellipse cx="-13" cy="-4" rx="9" ry="14" transform="rotate(288 -13 -4)" fill="#f3c3d2"/><circle r="6" fill="#f5d487"/>
+    </g>
+  </g>
+
+  <!-- tiny ceramic cat -->
+  <g transform="translate(410 466)">
+    <ellipse cx="42" cy="82" rx="48" ry="10" fill="#7a5b8e" opacity=".25"/>
+    <path d="M12 74c0-30 12-50 30-50s30 20 30 50c0 8-12 12-30 12S12 82 12 74Z" fill="#fffaf4" stroke="#e2d1e8" stroke-width="3"/>
+    <circle cx="42" cy="34" r="24" fill="#fffaf4" stroke="#e2d1e8" stroke-width="3"/>
+    <path d="M23 20l3-16 14 11M61 20l-3-16-14 11" fill="#fffaf4" stroke="#e2d1e8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M27 21l2-8 7 6M57 21l-2-8-7 6" fill="#f4cedb"/>
+    <path d="M31 34c2-2 5-2 7 0M46 34c2-2 5-2 7 0" stroke="#443052" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M42 39l-2.2 2.2h4.4Z" fill="#e7a9c0"/>
+    <path d="M39 43c-1 1.8-3 1.8-4 1M45 43c1 1.8 3 1.8 4 1" stroke="#443052" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+    <ellipse cx="25" cy="42" rx="4.5" ry="2.4" fill="#f4cedb" opacity=".7"/>
+    <ellipse cx="59" cy="42" rx="4.5" ry="2.4" fill="#f4cedb" opacity=".7"/>
+    <path d="M24 62c12 6 24 6 36 0" stroke="#e7a9c0" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <path d="M36 76l6 8 6-8" fill="#f4cedb"/>
+  </g>
+
+  <!-- ribbon curl -->
+  <path d="M60 520c46-28 70-6 104 8 52 22 94-24 142-20 44 4 72 36 124 12 28-12 48-32 78-28" stroke="#f1b7ca" stroke-width="14" stroke-linecap="round" fill="none" opacity=".9"/>
+  <path d="M60 520c46-28 70-6 104 8 52 22 94-24 142-20 44 4 72 36 124 12 28-12 48-32 78-28" stroke="#fbe1e9" stroke-width="4" stroke-linecap="round" fill="none" opacity=".9"/>
+
+  <!-- sparkles -->
+  <g fill="#b79cd6">
+    <path d="M514 110l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" opacity=".7"/>
+    <path d="M84 58l2.4 5.6 5.6 2.4-5.6 2.4L84 74l-2.4-5.6L76 66l5.6-2.4z" fill="#e7a9c0"/>
+    <circle cx="554" cy="232" r="4" fill="#e7a9c0" opacity=".7"/>
+  </g>
+</svg>

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="A cozy cafe table with a lavender latte, sketchbook and tulips by a rainy window">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8d77ad"/>
+      <stop offset="50%" stop-color="#b798c9"/>
+      <stop offset="100%" stop-color="#e6b8c9"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4e8"/>
+      <stop offset="100%" stop-color="#f1d8c6"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffaf5"/>
+      <stop offset="100%" stop-color="#e3d1e8"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe8b5" stop-opacity=".95"/>
+      <stop offset="55%" stop-color="#ffd36b" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#ffd36b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b3b70"/>
+      <stop offset="55%" stop-color="#7f6aac"/>
+      <stop offset="100%" stop-color="#d9a4c2"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+    <clipPath id="winclip"><rect x="60" y="58" width="480" height="292" rx="150"/></clipPath>
+  </defs>
+  <rect width="600" height="600" fill="url(#wall)"/>
+  <!-- window -->
+  <rect x="48" y="46" width="504" height="316" rx="158" fill="#f9efe9" opacity=".55"/>
+  <g clip-path="url(#winclip)">
+    <rect x="60" y="58" width="480" height="292" fill="url(#window)"/>
+    <g filter="url(#blur)" opacity=".75">
+      <circle cx="135" cy="270" r="38" fill="#ffd28a"/>
+      <circle cx="200" cy="300" r="30" fill="#f4a6c0"/>
+      <circle cx="292" cy="270" r="44" fill="#ffe0a3"/>
+      <circle cx="404" cy="285" r="36" fill="#d8b4ef"/>
+      <circle cx="488" cy="260" r="40" fill="#ffc989"/>
+    </g>
+    <g fill="#2e2448" opacity=".55">
+      <rect x="70" y="260" width="52" height="100" rx="4"/>
+      <rect x="130" y="232" width="40" height="128" rx="4"/>
+      <rect x="178" y="280" width="56" height="80" rx="4"/>
+      <rect x="242" y="250" width="44" height="110" rx="4"/>
+      <rect x="294" y="270" width="62" height="90" rx="4"/>
+      <rect x="364" y="238" width="42" height="122" rx="4"/>
+      <rect x="414" y="276" width="54" height="84" rx="4"/>
+      <rect x="476" y="248" width="50" height="112" rx="4"/>
+    </g>
+    <!-- raindrops and bokeh -->
+    <g fill="#fff7ee" opacity=".7">
+      <ellipse cx="110" cy="130" rx="3" ry="9"/><ellipse cx="168" cy="186" rx="2.5" ry="8"/><ellipse cx="216" cy="112" rx="3" ry="10"/><ellipse cx="284" cy="168" rx="2.4" ry="8"/><ellipse cx="342" cy="104" rx="3" ry="10"/><ellipse cx="398" cy="176" rx="2.4" ry="7"/><ellipse cx="454" cy="120" rx="3" ry="9"/><ellipse cx="502" cy="186" rx="2.6" ry="8"/><ellipse cx="140" cy="216" rx="2" ry="6"/><ellipse cx="330" cy="200" rx="2.3" ry="7"/><ellipse cx="430" cy="222" rx="2.2" ry="6"/>
+    </g>
+    <g fill="#ffe8c2" opacity=".8">
+      <circle cx="98" cy="288" r="5"/><circle cx="160" cy="302" r="4"/><circle cx="232" cy="292" r="5"/><circle cx="316" cy="288" r="4"/><circle cx="390" cy="300" r="5"/><circle cx="456" cy="286" r="4"/><circle cx="520" cy="300" r="5"/>
+    </g>
+  </g>
+  <path d="M300 58v292M60 204h480" stroke="#f9efe9" stroke-width="10"/>
+  <path d="M300 58v292M60 204h480" stroke="#d9c1dd" stroke-width="2.5"/>
+  <path d="M46 356h508" stroke="#f9efe9" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- table -->
+  <path d="M0 386c140-30 460-30 600 0v214H0Z" fill="url(#table)"/>
+  <path d="M0 398c150-24 450-24 600 0" stroke="#e7c9bb" stroke-width="3" fill="none" opacity=".7"/>
+
+  <!-- warm lamp glow -->
+  <circle cx="470" cy="180" r="140" fill="url(#lamp)"/>
+  <path d="M470 64v34" stroke="#5c4a6e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M436 128c0-20 15-36 34-36s34 16 34 36v10h-68Z" fill="#f6cfd8"/>
+  <path d="M436 132h68" stroke="#e3aab9" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="470" cy="46" r="15" fill="#fff6df"/>
+
+  <!-- vase with tulips -->
+  <g transform="translate(92 300)">
+    <path d="M40 96c-14-6-34-22-30-48 16-2 28 8 34 24" fill="#9bb89e"/>
+    <path d="M56 96c12-8 30-26 24-52-16 0-26 12-30 28" fill="#7fa187"/>
+    <g stroke="#7c9d83" stroke-width="4" fill="none" stroke-linecap="round">
+      <path d="M48 92c0-36-8-62-20-88"/><path d="M50 92c2-38 12-66 26-94"/><path d="M52 94c4-28 14-44 30-58"/>
+    </g>
+    <g>
+      <path d="M16 6c10-14 24-10 26 4 2 14-10 24-24 20-10-3-11-14-2-24Z" fill="#f5b9cc"/>
+      <path d="M24 8c4-8 12-8 16 0 3 8-2 16-9 14-7-1-10-7-7-14Z" fill="#f8d3de"/>
+      <path d="M68 2c10-14 26-10 28 4 2 14-10 24-24 20-11-3-13-14-4-24Z" fill="#f1a6bf"/>
+      <path d="M78 2c4-8 12-8 16 0 3 8-2 16-9 14-7-1-10-7-7-14Z" fill="#f8d3de"/>
+      <path d="M70 38c8-12 22-10 24 2 2 12-8 20-20 16-9-3-11-11-4-18Z" fill="#f6c2d2"/>
+    </g>
+    <path d="M26 92h42l-7 76c-1 10-27 10-28 0Z" fill="#d9c9f2"/>
+    <path d="M30 104c12 6 24 6 36 0" stroke="#fff9f3" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/>
+    <ellipse cx="47" cy="170" rx="34" ry="7" fill="#c8b1d8" opacity=".45"/>
+  </g>
+
+  <!-- open sketchbook -->
+  <g transform="translate(206 380) rotate(-5 100 70)">
+    <rect x="0" y="0" width="222" height="150" rx="10" fill="#fffdf9" stroke="#e3d2e7" stroke-width="3"/>
+    <path d="M111 4v142" stroke="#e6d6ea" stroke-width="3"/>
+    <path d="M111 4v142" stroke="#cbb6d4" stroke-width="1.5"/>
+    <g stroke="#b8a1cb" stroke-width="3" stroke-linecap="round" opacity=".7">
+      <path d="M20 28h72M20 44h58M20 60h66"/>
+    </g>
+    <!-- doodle flowers on right page -->
+    <g transform="translate(148 44)">
+      <path d="M0 36c2-22 18-34 34-36" stroke="#8fa891" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <circle cx="36" cy="2" r="9" fill="#f2b6c8"/><circle cx="50" cy="8" r="8" fill="#f6c9d5"/><circle cx="42" cy="16" r="8" fill="#eeb0c5"/><circle cx="29" cy="12" r="7.5" fill="#f6c9d5"/><circle cx="40" cy="11" r="5" fill="#f7d98d"/>
+      <path d="M8 30c8-10 18-14 26-12-2 10-12 18-26 12Z" fill="#b9c9a7"/>
+      <path d="M18 46c10-8 22-8 28-2-8 8-20 10-28 2Z" fill="#d7b3df"/>
+    </g>
+    <g transform="translate(30 82)">
+      <path d="M0 30c14-18 34-26 56-24" stroke="#9a83b6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M20 24c8-8 20-10 28-4-8 8-20 10-28 4Z" fill="#f2b9ca"/>
+      <circle cx="8" cy="14" r="4" fill="#f7d98d"/>
+    </g>
+    <path d="M190 6c14-10 24-6 26 6-12 10-24 8-26-6Z" fill="#d9c9f2"/>
+    <path d="M30 160l6-22 12 18Z" fill="#e8c5d4"/>
+  </g>
+
+  <!-- latte cup -->
+  <g transform="translate(338 340)">
+    <ellipse cx="80" cy="158" rx="92" ry="16" fill="#c8a8ba" opacity=".35"/>
+    <path d="M14 142c8 16 26 22 66 22s58-6 66-22Z" fill="#f3e2e8"/>
+    <ellipse cx="80" cy="142" rx="66" ry="14" fill="#fffaf4"/>
+    <path d="M26 52h108l-10 78c-2 14-18 20-44 20s-42-6-44-20Z" fill="url(#cup)" stroke="#e2d2e8" stroke-width="3"/>
+    <path d="M133 68c34-6 42 46 2 54" fill="none" stroke="#f5ece9" stroke-width="13" stroke-linecap="round"/>
+    <path d="M133 68c34-6 42 46 2 54" fill="none" stroke="#d9c5df" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+    <ellipse cx="80" cy="54" rx="54" ry="15" fill="#f6ecf7" stroke="#e2d2e8" stroke-width="3"/>
+    <ellipse cx="80" cy="55" rx="46" ry="11.5" fill="#c7a6d8"/>
+    <path d="M80 61c-13-9-20-14-20-21 0-5 4-8 9-9 5 0 8 3 11 7 3-4 6-7 11-7 5 1 9 4 9 9 0 7-7 12-20 21Z" fill="#fff5e8"/>
+    <path d="M67 68c6 4 20 4 26 0" stroke="#b992c9" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55"/>
+    <path d="M48 90c10 8 54 8 64 0" stroke="#ead9ef" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8"/>
+    <!-- steam -->
+    <g stroke="#fff9f3" stroke-width="5" stroke-linecap="round" fill="none" opacity=".55">
+      <path d="M62 34c-8-12 8-16 0-30"/><path d="M86 30c-8-12 8-16 0-28"/><path d="M106 36c-7-10 6-14 0-24"/>
+    </g>
+  </g>
+
+  <!-- little spoon & petals -->
+  <g transform="translate(506 470) rotate(28)">
+    <rect x="6" y="0" width="8" height="60" rx="4" fill="#cbb7d8"/>
+    <ellipse cx="10" cy="68" rx="13" ry="18" fill="#d9c9f2"/>
+  </g>
+  <g fill="#f2b8c9">
+    <ellipse cx="180" cy="540" rx="12" ry="6" transform="rotate(-24 180 540)"/>
+    <ellipse cx="552" cy="360" rx="11" ry="5.5" transform="rotate(32 552 360)"/>
+    <ellipse cx="304" cy="564" rx="9" ry="4.5" transform="rotate(12 304 564)"/>
+  </g>
+  <!-- tiny sparkles -->
+  <g fill="#fff7df">
+    <path d="M150 174l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
+    <path d="M388 142l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" opacity=".8"/>
+  </g>
+</svg>
